@@ -1,0 +1,7 @@
+{
+  "name": "tidebound-atlas",
+  "private": true,
+  "type": "module",
+  "description": "TIDEBOUND ATLAS — drag the moon, rewrite the map. A dusk-island open world for make.fun.",
+  "license": "MIT"
+}

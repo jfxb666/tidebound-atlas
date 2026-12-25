@@ -1,0 +1,10 @@
+# local build output and working notes
+out/
+STATUS.md
+dispatch-prompt.txt
+dispatch-run*.log
+node_modules/
+.vscode/
+.codeartsdoer/
+Thumbs.db
+.DS_Store
